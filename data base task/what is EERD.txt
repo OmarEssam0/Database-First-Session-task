@@ -1,0 +1,3 @@
+what is EERD ? 
+
+it is enhanced from erd entity relation digram that has a more feature like Inheritance , Specialization/Generalization , Categorization and Complex Relationships
